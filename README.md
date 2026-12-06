@@ -1,7 +1,7 @@
 # ⏱️ Focus To-Do MCP Server
 
 [![MCP Protocol](https://img.shields.io/badge/MCP-Protocol-blue.svg)](https://modelcontextprotocol.io)
-[![Official Skill](https://img.shields.io/badge/Official%20Skill-Focus%20OS%20($19)-orange.svg)](https://wisetools.gumroad.com/l/focus-os-sprint-planner)
+[![Official Skill](https://img.shields.io/badge/Official%20Skill-Focus%20OS%20($9)-orange.svg)](https://wisetools.gumroad.com/l/focus-os-sprint-planner)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
 
 > 🧠 **Supercharge with Focus OS:** Take this MCP server beyond raw database access. Transform Claude, Cursor, and AI agents into your autonomous Chief of Staff with the official **[Focus OS — Autonomous Sprint & Pomodoro Planner Skill](https://wisetools.gumroad.com/l/focus-os-sprint-planner)** by Wise Tools (Eisenhower prioritization, 8-pomodoro daily budgets, and automated backlog grooming).

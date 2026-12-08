@@ -13,7 +13,7 @@ body {
   line-height: 1.6; -webkit-font-smoothing: antialiased;
   border-left: 8px solid transparent; border-image: var(--bar) 1;
 }
-main { max-width: 960px; margin: 0 auto; padding: 72px 24px 48px; }
+main { max-width: 960px; margin: 0 auto; padding: 40px 24px 48px; }
 a { color: var(--accent); }
 strong { color: #fff; }
 code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: .92em;
@@ -21,6 +21,23 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 pre { margin: 12px 0 20px; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line);
       border-radius: 10px; overflow-x: auto; font-size: 14px; line-height: 1.55; }
 pre code { background: none; padding: 0; font-size: inherit; }
+
+.topbar { display: flex; justify-content: flex-end; margin-bottom: 24px; }
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 4px; padding: 4px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 999px;
+  font-size: 13px; font-weight: 600;
+}
+.lang-switch a, .lang-switch span {
+  padding: 4px 10px; border-radius: 999px; text-decoration: none;
+  color: var(--muted); line-height: 1.2;
+}
+.lang-switch a:hover { color: var(--text); }
+.lang-switch .active { background: var(--accent); color: #fff; }
+
+html.redirecting body { opacity: 0; }
+.chooser { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 20px; }
+.chooser .intro { margin: 0; }
 
 .hero { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .tile { width: 136px; height: 136px; border-radius: 30px; background: #fff; display: grid; place-items: center; }
@@ -78,7 +95,7 @@ footer p { margin: 4px 0; }
 footer a { color: var(--muted); }
 
 @media (max-width: 760px) {
-  main { padding-top: 48px; }
+  main { padding-top: 28px; }
   section { margin-top: 64px; }
   .cards, .cards.two, .offer, .pix { grid-template-columns: 1fr; }
   table { font-size: 13px; } th, td { padding: 8px 6px; } th { font-size: 11px; letter-spacing: .03em; }

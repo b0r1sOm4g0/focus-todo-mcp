@@ -1,0 +1,25 @@
+# Focus To-Do MCP
+
+> Free, open-source (MIT) MCP server that connects the local Focus To-Do database (tasks, projects, subtasks and Pomodoro sessions) to Claude, Cursor and other MCP clients. Unofficial integration by Wise Tools, made by Jonas Melo.
+
+- Reading needs no account login, API key or export: it reads the app's local IndexedDB in read-only mode.
+- Writing goes through the Focus To-Do extension in a dedicated Chrome instance, signed in to the user's Focus To-Do account. The setup steps are documented for Linux.
+- Every write is confirmed by the user in a form; MCP clients without confirmation forms can read but not write.
+- Runs on Linux, macOS and Windows with Node.js 22+. Supports the extension in Chrome, Chromium, Brave, Edge and Vivaldi, and the Microsoft Store app.
+- The Focus OS planning skill is a separate, optional paid product (US$ 9 on Gumroad).
+- Not affiliated with or endorsed by Focus To-Do.
+
+## Pages
+
+- [English](https://focus-todo-mcp.jonashm.com/en/)
+- [Português](https://focus-todo-mcp.jonashm.com/pt/)
+- [Español](https://focus-todo-mcp.jonashm.com/es/)
+
+## Source
+
+- [GitHub repository](https://github.com/b0r1sOm4g0/focus-todo-mcp)
+- [README](https://raw.githubusercontent.com/b0r1sOm4g0/focus-todo-mcp/main/README.md)
+
+## Author
+
+- [Jonas Melo](https://jonashm.com/en)

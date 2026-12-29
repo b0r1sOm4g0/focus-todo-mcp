@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://focus-todo-mcp.jonashm.com/sitemap.xml

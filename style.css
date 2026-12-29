@@ -91,6 +91,12 @@ td { color: var(--muted); }
 .pix { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; }
 .pix img { width: 168px; height: 168px; border-radius: 10px; background: #fff; padding: 8px; }
 
+#faq h2 { margin-bottom: 20px; }
+.faq { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin: 0 0 12px; }
+.faq summary { padding: 16px 20px; cursor: pointer; }
+.faq summary h3 { display: inline; font-size: 17px; }
+.faq p { color: var(--muted); margin: 0; padding: 0 20px 18px; max-width: 780px; }
+
 footer { max-width: 960px; margin: 0 auto; padding: 32px 24px 56px;
          border-top: 1px solid var(--line); font-size: 14px; color: var(--faint); }
 footer p { margin: 4px 0; }

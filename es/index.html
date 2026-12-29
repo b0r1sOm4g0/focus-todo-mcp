@@ -29,6 +29,100 @@
   <meta property="og:image:alt" content="Focus To-Do MCP: tus tareas y Pomodoros dentro de Claude. Integración no oficial.">
   <meta name="twitter:card" content="summary_large_image">
 
+  <meta name="robots" content="max-image-preview:large">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "WebPage",
+    "FAQPage"
+   ],
+   "@id": "https://focus-todo-mcp.jonashm.com/es/#webpage",
+   "url": "https://focus-todo-mcp.jonashm.com/es/",
+   "name": "Focus To-Do MCP: tus tareas y Pomodoros dentro de Claude",
+   "description": "Servidor MCP open source que conecta tus tareas y Pomodoros locales de Focus To-Do con Claude, Cursor y agentes de IA. Sin login, sin API key. MIT.",
+   "inLanguage": "es",
+   "dateModified": "2026-12-29",
+   "about": {
+    "@id": "https://focus-todo-mcp.jonashm.com/#software"
+   },
+   "author": {
+    "@id": "https://jonashm.com/#person"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Necesito login o API key?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para leer, no: el servidor lee directamente la base de datos que Focus To-Do ya guarda en tu computadora. Para crear o cambiar tareas, la app corre en una instancia separada de Chrome, donde entras una vez en tu cuenta de Focus To-Do."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿La IA puede borrar o cambiar tareas sin que yo lo vea?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Cada cambio aparece en un formulario y solo ocurre si lo confirmas. Los clientes MCP sin ese formulario pueden leer, pero no escribir."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿En qué sistemas y navegadores funciona?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "En Linux, macOS y Windows, con la extensión de Focus To-Do en Chrome, Chromium, Brave, Edge o Vivaldi, y también con la app de Microsoft Store. Necesita Node.js 22 o más nuevo. El paso a paso de escritura del README es para Linux."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Puedo pedirle a Claude un informe de enfoque?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí. Puedes preguntar, por ejemplo, cuánto tiempo te enfocaste esta semana en cada proyecto. El servidor devuelve los minutos por día y por proyecto y separa lo que vino del temporizador de lo que registraste a mano."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Es gratis y oficial?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Es gratis, con licencia MIT, pero no es oficial: es una integración independiente de Wise Tools, sin respaldo de Focus To-Do. La skill Focus OS, de planificación, es de pago y opcional."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareSourceCode",
+   "@id": "https://focus-todo-mcp.jonashm.com/#software",
+   "name": "Focus To-Do MCP",
+   "description": "Servidor MCP open source que conecta tus tareas y Pomodoros locales de Focus To-Do con Claude, Cursor y agentes de IA. Sin login, sin API key. MIT.",
+   "url": "https://focus-todo-mcp.jonashm.com/es/",
+   "codeRepository": "https://github.com/b0r1sOm4g0/focus-todo-mcp",
+   "license": "https://github.com/b0r1sOm4g0/focus-todo-mcp/blob/main/LICENSE",
+   "image": "https://focus-todo-mcp.jonashm.com/social-preview.png",
+   "isAccessibleForFree": true,
+   "author": {
+    "@id": "https://jonashm.com/#person"
+   },
+   "programmingLanguage": "JavaScript",
+   "runtimePlatform": "Node.js 22+"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://jonashm.com/#person",
+   "name": "Jonas Melo",
+   "url": "https://jonashm.com",
+   "sameAs": [
+    "https://github.com/b0r1sOm4g0"
+   ]
+  }
+ ]
+}
+  </script>
+
   <link rel="stylesheet" href="../style.css">
   <style>:root { --accent: #ff3d4a; --bar: linear-gradient(#ff6222, #ff0c5f); }</style>
 </head>
@@ -59,7 +153,7 @@
         <a class="btn" href="#focus-os">Skill Focus OS (US$ 9)</a>
       </div>
       <p class="lead">
-        Conecta la base de datos local de <a href="https://www.focustodo.cn/">Focus To-Do</a> (app de Windows o extensión de Chrome)
+        Focus To-Do MCP es un servidor MCP gratis y open source que conecta la base de datos local de <a href="https://www.focustodo.cn/">Focus To-Do</a> (app de Windows o extensión de Chrome)
         directamente con Claude, Cursor y otros clientes MCP. <strong>Sin iniciar sesión, sin API key, sin exportar nada.</strong>
       </p>
       <p class="intro" style="margin:0">⭐ ¿Te sirvió? <a href="https://github.com/b0r1sOm4g0/focus-todo-mcp">Deja una estrella en GitHub</a>: es gratis y ayuda a que el proyecto llegue a más gente.</p>
@@ -142,13 +236,24 @@ claude mcp add --scope user focus-todo node "$(pwd)/index.mjs"</code></pre>
         <a class="btn primary" href="https://wisetools.gumroad.com/l/focus-os-sprint-planner">Ver en Gumroad · US$ 9</a>
       </div>
     </section>
+
+    <section id="faq">
+      <p class="kicker">Dudas</p>
+      <h2>Preguntas frecuentes</h2>
+      <details class="faq" open><summary><h3>¿Necesito login o API key?</h3></summary><p>Para leer, no: el servidor lee directamente la base de datos que Focus To-Do ya guarda en tu computadora. Para crear o cambiar tareas, la app corre en una instancia separada de Chrome, donde entras una vez en tu cuenta de Focus To-Do.</p></details>
+      <details class="faq"><summary><h3>¿La IA puede borrar o cambiar tareas sin que yo lo vea?</h3></summary><p>No. Cada cambio aparece en un formulario y solo ocurre si lo confirmas. Los clientes MCP sin ese formulario pueden leer, pero no escribir.</p></details>
+      <details class="faq"><summary><h3>¿En qué sistemas y navegadores funciona?</h3></summary><p>En Linux, macOS y Windows, con la extensión de Focus To-Do en Chrome, Chromium, Brave, Edge o Vivaldi, y también con la app de Microsoft Store. Necesita Node.js 22 o más nuevo. El paso a paso de escritura del README es para Linux.</p></details>
+      <details class="faq"><summary><h3>¿Puedo pedirle a Claude un informe de enfoque?</h3></summary><p>Sí. Puedes preguntar, por ejemplo, cuánto tiempo te enfocaste esta semana en cada proyecto. El servidor devuelve los minutos por día y por proyecto y separa lo que vino del temporizador de lo que registraste a mano.</p></details>
+      <details class="faq"><summary><h3>¿Es gratis y oficial?</h3></summary><p>Es gratis, con licencia MIT, pero no es oficial: es una integración independiente de Wise Tools, sin respaldo de Focus To-Do. La skill Focus OS, de planificación, es de pago y opcional.</p></details>
+    </section>
   </main>
 
   <footer>
     <p>Integración independiente y no oficial de <strong>Wise Tools</strong>. Sin afiliación ni respaldo de Focus To-Do.
        El nombre y el logo de Focus To-Do pertenecen a su titular y se usan solo para identificar la integración.</p>
     <p>Distribuido bajo la <a href="https://github.com/b0r1sOm4g0/focus-todo-mcp/blob/main/LICENSE">Licencia MIT</a>
-       · Hecho por <a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a> · <a href="https://wisetools.gumroad.com/">Tienda de Wise Tools</a></p>
+       · Hecho por <a href="https://jonashm.com/es">Jonas Melo</a> (<a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a>) · <a href="https://wisetools.gumroad.com/">Tienda de Wise Tools</a></p>
+    <p>Otros proyectos: <a href="https://adsparo-mcp.jonashm.com/es/">Adsparo MCP</a> · <a href="https://earth.jonashm.com/es/">Earth Live Simulator</a> · <a href="https://skill-carousel-video.jonashm.com/es/">Skill Carousel Video</a> · <a href="https://skill-security-auditor.jonashm.com/es/">Skill Security Auditor</a></p>
   </footer>
 
   <script>

@@ -8,6 +8,8 @@
 
 MCP server that connects your local [Focus To-Do](https://www.focustodo.cn/) database (Windows app or Chrome Extension on Linux/macOS) directly to Claude, Cursor, and MCP clients — no account login, no API key, no export needed.
 
+⭐ **Found it useful? [Star this repo](https://github.com/b0r1sOm4g0/focus-todo-mcp)**: it's free and helps more people find the project.
+
 🏆 **Liked it? [Vote for it on mamãe virei dev](https://mamaevireidev.com.br/?p=jonashm-3)**, a ranking of projects by Brazilian devs — open the page and hit like, no sign-up.
 
 ## What it does

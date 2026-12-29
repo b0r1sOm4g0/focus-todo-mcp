@@ -7,6 +7,9 @@
 > 🧠 **Supercharge with Focus OS:** Take this MCP server beyond raw database access. Transform Claude, Cursor, and AI agents into your autonomous Chief of Staff with the official **[Focus OS — Autonomous Sprint & Pomodoro Planner Skill](https://wisetools.gumroad.com/l/focus-os-sprint-planner)** by Wise Tools (Eisenhower prioritization, 8-pomodoro daily budgets, and automated backlog grooming).
 
 MCP server that connects your local [Focus To-Do](https://www.focustodo.cn/) database (Windows app or Chrome Extension on Linux/macOS) directly to Claude, Cursor, and MCP clients — no account login, no API key, no export needed.
+
+🏆 **Liked it? [Vote for it on mamãe virei dev](https://mamaevireidev.com.br/?p=jonashm-3)**, a ranking of projects by Brazilian devs — open the page and hit like, no sign-up.
+
 ## What it does
 
 Exposes your Focus To-Do tasks, projects, subtasks and Pomodoro sessions to Claude (or any MCP-compatible client) by parsing the app's IndexedDB (Chrome LevelDB format) stored locally.

@@ -7,6 +7,7 @@
   <meta name="description" content="Open-source MCP server that connects your local Focus To-Do tasks and Pomodoros to Claude, Cursor and AI agents. No login, no API key. MIT.">
   <link rel="alternate" hreflang="pt-BR" href="https://focus-todo-mcp.jonashm.com/pt/">
   <link rel="alternate" hreflang="en" href="https://focus-todo-mcp.jonashm.com/en/">
+  <link rel="alternate" hreflang="es" href="https://focus-todo-mcp.jonashm.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://focus-todo-mcp.jonashm.com/">
   <link rel="icon" type="image/png" sizes="256x256" href="logo-256.png">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -17,6 +18,7 @@
   <meta property="og:site_name" content="Focus To-Do MCP">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="es_ES">
   <meta property="og:title" content="Focus To-Do MCP: your tasks and Pomodoros inside Claude">
   <meta property="og:description" content="Open-source MCP server that connects your local Focus To-Do tasks and Pomodoros to Claude, Cursor and AI agents. No login, no API key. MIT.">
   <meta property="og:url" content="https://focus-todo-mcp.jonashm.com/">
@@ -33,7 +35,7 @@
       var saved = null;
       try { saved = localStorage.getItem('lang'); } catch (e) {}
       var target = null;
-      if (saved === 'pt' || saved === 'en') {
+      if (saved === 'pt' || saved === 'en' || saved === 'es') {
         target = saved;
       } else {
         var langs = (navigator.languages && navigator.languages.length)
@@ -45,6 +47,11 @@
             target = 'pt';
             break;
           }
+        }
+        // sem português na lista: vale o primeiro entre espanhol e inglês
+        for (var j = 0; !target && j < langs.length; j++) {
+          var m = /^(es|en)(?:[-_]|$)/.exec(String(langs[j] || '').toLowerCase());
+          if (m) target = m[1];
         }
         if (!target) target = 'en';
       }
@@ -61,13 +68,14 @@
   <main class="chooser">
     <img class="logo" src="logo-256.png" width="136" height="136" alt="Focus To-Do logo">
     <h1>Focus To-Do MCP</h1>
-    <p class="tagline">Choose your language · Escolhe o teu idioma</p>
+    <p class="tagline">Choose your language · Escolhe o teu idioma · Elige tu idioma</p>
     <div class="actions">
-      <a class="btn primary" href="pt/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
-      <a class="btn" href="en/" hreflang="en" lang="en">English</a>
+      <a class="btn primary" href="pt/" hreflang="pt-BR" lang="pt-BR"><img src="flags/br.svg" width="18" height="12" alt="">Português</a>
+      <a class="btn" href="en/" hreflang="en" lang="en"><img src="flags/us.svg" width="18" height="12" alt="">English</a>
+      <a class="btn" href="es/" hreflang="es" lang="es"><img src="flags/es.svg" width="18" height="12" alt="">Español</a>
     </div>
     <noscript>
-      <p class="intro">JavaScript is disabled. Pick one of the links above to continue.<br>JavaScript tá desativado. Escolhe um dos links acima pra continuar.</p>
+      <p class="intro">JavaScript is disabled. Pick one of the links above to continue.<br>JavaScript tá desativado. Escolhe um dos links acima pra continuar.<br>JavaScript está desactivado. Elige uno de los enlaces de arriba para continuar.</p>
     </noscript>
   </main>
 </body>

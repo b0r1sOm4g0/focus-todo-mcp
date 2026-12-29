@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Focus To-Do MCP: tus tareas y Pomodoros dentro de Claude</title>
+  <meta name="description" content="Servidor MCP open source que conecta tus tareas y Pomodoros locales de Focus To-Do con Claude, Cursor y agentes de IA. Sin login, sin API key. MIT.">
+  <link rel="canonical" href="https://focus-todo-mcp.jonashm.com/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://focus-todo-mcp.jonashm.com/pt/">
+  <link rel="alternate" hreflang="en" href="https://focus-todo-mcp.jonashm.com/en/">
+  <link rel="alternate" hreflang="es" href="https://focus-todo-mcp.jonashm.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://focus-todo-mcp.jonashm.com/">
+  <link rel="icon" type="image/png" sizes="256x256" href="../logo-256.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+  <meta name="theme-color" content="#0d1117">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Focus To-Do MCP">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:title" content="Focus To-Do MCP: tus tareas y Pomodoros dentro de Claude">
+  <meta property="og:description" content="Servidor MCP open source que conecta tus tareas y Pomodoros locales de Focus To-Do con Claude, Cursor y agentes de IA. Sin login, sin API key. MIT.">
+  <meta property="og:url" content="https://focus-todo-mcp.jonashm.com/es/">
+  <meta property="og:image" content="https://focus-todo-mcp.jonashm.com/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Focus To-Do MCP: tus tareas y Pomodoros dentro de Claude. Integración no oficial.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="stylesheet" href="../style.css">
+  <style>:root { --accent: #ff3d4a; --bar: linear-gradient(#ff6222, #ff0c5f); }</style>
+</head>
+<body>
+  <main>
+    <nav class="topbar" aria-label="Idioma">
+      <div class="lang-switch">
+        <a href="../pt/" data-set-lang="pt" hreflang="pt-BR" lang="pt-BR" title="Português"><img src="../flags/br.svg" width="18" height="12" alt="">PT</a>
+        <a href="../en/" data-set-lang="en" hreflang="en" lang="en" title="English"><img src="../flags/us.svg" width="18" height="12" alt="">EN</a>
+        <span class="active" aria-current="page" title="Español"><img src="../flags/es.svg" width="18" height="12" alt="">ES</span>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <img class="logo" src="../logo-256.png" width="136" height="136" alt="Logo de Focus To-Do">
+      <h1>Focus To-Do MCP</h1>
+      <p class="tagline">Tus tareas y Pomodoros, dentro de Claude. Sin login, sin API key.</p>
+      <div class="pills">
+        <span class="pill ok">Código abierto · MIT · Gratis</span>
+        <span class="pill">Integración no oficial</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/b0r1sOm4g0/focus-todo-mcp">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          Ver en GitHub · ⭐ Estrella
+        </a>
+        <a class="btn" href="#install">Instalar</a>
+        <a class="btn" href="#focus-os">Skill Focus OS (US$ 9)</a>
+      </div>
+      <p class="lead">
+        Conecta la base de datos local de <a href="https://www.focustodo.cn/">Focus To-Do</a> (app de Windows o extensión de Chrome)
+        directamente con Claude, Cursor y otros clientes MCP. <strong>Sin iniciar sesión, sin API key, sin exportar nada.</strong>
+      </p>
+      <p class="intro" style="margin:0">⭐ ¿Te sirvió? <a href="https://github.com/b0r1sOm4g0/focus-todo-mcp">Deja una estrella en GitHub</a>: es gratis y ayuda a que el proyecto llegue a más gente.</p>
+      <p class="intro" style="margin:0">🏆 ¿Te gustó? <a href="https://mamaevireidev.com.br/?p=jonashm-3">Vótalo en mamãe virei dev</a>, un ranking de proyectos de devs brasileños: abre la ficha y dale me gusta, sin registro.</p>
+    </header>
+
+    <section id="features">
+      <p class="kicker">Qué hace</p>
+      <h2>Tu agente ve en qué estás trabajando</h2>
+      <p class="intro">Expone tus tareas, proyectos, subtareas y sesiones de Pomodoro de Focus To-Do a cualquier cliente compatible con MCP.</p>
+      <div class="cards">
+        <div class="card"><h3>Lee directo del disco</h3><p>Lee el IndexedDB de la propia app (LevelDB de Chrome) en modo de solo lectura, con una caché en memoria de 30 segundos.</p></div>
+        <div class="card"><h3>Escribe a través de la app</h3><p>Crea, actualiza y completa tareas con el código de la propia extensión, así que la recurrencia y la sincronización en la nube funcionan igual que en la app.</p></div>
+        <div class="card"><h3>Tú apruebas cada escritura</h3><p>Confirmas cada cambio en un formulario. Los clientes sin formulario de confirmación pueden leer, pero no escribir: la aprobación nunca queda en manos del modelo.</p></div>
+        <div class="card"><h3>Informes de foco</h3><p>Tiempo de foco de hoy, estadísticas de Pomodoro por día y minutos de foco por día y por proyecto, separando tiempo manual y temporizador.</p></div>
+        <div class="card"><h3>Encuentra duplicadas</h3><p>Detecta y elimina copias extra de tareas recurrentes que se crean al usar varios clientes a la vez.</p></div>
+        <div class="card"><h3>Detección automática</h3><p>Encuentra la base de datos en Chrome, Chromium, Brave, Edge y Vivaldi (incluidos Flatpak y Snap) o en la app de Microsoft Store.</p></div>
+      </div>
+    </section>
+
+    <section id="install">
+      <p class="kicker">Instalación</p>
+      <h2>Funcionando en pocos minutos</h2>
+      <p class="intro">Necesitas <strong>Node.js 22+</strong> y Focus To-Do instalado como extensión de Chrome (Linux, macOS, Windows) o app de Microsoft Store (Windows).</p>
+<pre><code>git clone https://github.com/b0r1sOm4g0/focus-todo-mcp
+cd focus-todo-mcp
+npm install
+claude mcp add --scope user focus-todo node "$(pwd)/index.mjs"</code></pre>
+      <p class="intro" style="margin:0">Después reinicia Claude Code. Para escribir hace falta una instancia de Chrome dedicada a Focus To-Do; la configuración tiene cuatro pasos y está en el
+         <a href="https://github.com/b0r1sOm4g0/focus-todo-mcp#write-setup-dedicated-chrome-instance-linux">README</a>.</p>
+    </section>
+
+    <section id="tools">
+      <p class="kicker">Herramientas</p>
+      <h2>Herramientas de lectura</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Herramienta</th><th>Descripción</th></tr></thead>
+          <tbody>
+            <tr><td><code>list_projects</code></td><td>Proyectos y etiquetas (los proyectos del sistema se ocultan por defecto).</td></tr>
+            <tr><td><code>list_tasks</code></td><td>Tareas por proyecto y estado: activas, atrasadas, completadas o todas, según las reglas de la app.</td></tr>
+            <tr><td><code>search_tasks</code></td><td>Búsqueda por nombre, notas o etiqueta.</td></tr>
+            <tr><td><code>get_task</code></td><td>Detalles completos con subtareas, tiempo total de foco y Pomodoros recientes.</td></tr>
+            <tr><td><code>list_subtasks</code></td><td>Subtareas de una tarea.</td></tr>
+            <tr><td><code>get_pomodoro_stats</code></td><td>Estadísticas de Pomodoro por día de los últimos N días.</td></tr>
+            <tr><td><code>get_focus_report</code></td><td>Minutos de foco en un rango de fechas, por día y por proyecto, separando tiempo manual y temporizador.</td></tr>
+            <tr><td><code>get_today_focus</code></td><td>Tiempo de foco de hoy, Pomodoros completados, tareas que vencen hoy y atrasadas.</td></tr>
+            <tr><td><code>find_duplicate_tasks</code></td><td>Repeticiones duplicadas de tareas recurrentes.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h2 style="margin-top:40px">Herramientas de escritura</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Herramienta</th><th>Descripción</th></tr></thead>
+          <tbody>
+            <tr><td><code>create_task</code></td><td>Nueva tarea con fecha límite, prioridad, proyecto, notas y recurrencia.</td></tr>
+            <tr><td><code>update_task</code></td><td>Renombra, mueve, cambia la prioridad, reprograma o reestima una tarea.</td></tr>
+            <tr><td><code>complete_tasks</code> / <code>uncomplete_tasks</code></td><td>Completa o reabre tareas; las recurrentes generan su siguiente repetición.</td></tr>
+            <tr><td><code>skip_occurrences</code></td><td>Salta la repetición actual de una tarea recurrente sin marcarla como completada.</td></tr>
+            <tr><td><code>delete_tasks</code></td><td>Borrado lógico (soft-delete) de una o más tareas.</td></tr>
+            <tr><td><code>remove_duplicate_tasks</code></td><td>Borra las copias extra; la copia que se conserva nunca se borra.</td></tr>
+            <tr><td><code>create_subtask</code> / <code>update_subtask</code></td><td>Añade, renombra, completa, reabre o elimina subtareas.</td></tr>
+            <tr><td><code>create_project</code></td><td>Nueva lista de proyecto o etiqueta, con color opcional.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">La instancia dedicada de Chrome escucha para depuración solo en localhost, pero cualquier proceso local puede controlarla.
+        Deja en ella únicamente Focus To-Do: sin cuenta de Google y sin otros inicios de sesión.</p>
+    </section>
+
+    <section id="focus-os">
+      <div class="offer">
+        <div>
+          <p class="kicker">Opcional, de pago</p>
+          <h2>Focus OS: skill de planificación de sprints y Pomodoros</h2>
+          <p>Lleva este servidor más allá de los datos en bruto: convierte a Claude, Cursor y otros agentes en un Chief of Staff con priorización de Eisenhower,
+             un presupuesto diario de 8 Pomodoros y organización automática del backlog. El servidor MCP sigue siendo gratis.</p>
+        </div>
+        <a class="btn primary" href="https://wisetools.gumroad.com/l/focus-os-sprint-planner">Ver en Gumroad · US$ 9</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Integración independiente y no oficial de <strong>Wise Tools</strong>. Sin afiliación ni respaldo de Focus To-Do.
+       El nombre y el logo de Focus To-Do pertenecen a su titular y se usan solo para identificar la integración.</p>
+    <p>Distribuido bajo la <a href="https://github.com/b0r1sOm4g0/focus-todo-mcp/blob/main/LICENSE">Licencia MIT</a>
+       · Hecho por <a href="https://github.com/b0r1sOm4g0">b0r1sOm4g0</a> · <a href="https://wisetools.gumroad.com/">Tienda de Wise Tools</a></p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('[data-set-lang]').forEach(function (el) {
+      el.addEventListener('click', function () {
+        try { localStorage.setItem('lang', el.getAttribute('data-set-lang')); } catch (e) {}
+        if (window.location.search || window.location.hash) {
+          el.setAttribute('href', el.getAttribute('href').split('?')[0].split('#')[0] + window.location.search + window.location.hash);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
